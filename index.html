@@ -535,9 +535,8 @@
   }
 
   function exportPDF() {
-    const customer = (window._customer || "Quote").replace(/[^a-zA-Z0-9_-]/g, "_");
     const qNum = window._qNum || "Quote";
-    const filename = customer + "_" + qNum + ".pdf";
+    const filename = qNum + ".pdf";
     const wrapper = document.querySelector(".quote-doc-wrapper");
     if (!wrapper) return;
     const pageW = 8.0 * 96;
